@@ -1,10 +1,10 @@
 {
   "profile": {
-    "name": "Martín López",
+    "name": "Felipe Moreno",
     "roleLine": "Ingeniero Mecánico · Ciencia de Datos & Machine Learning",
-    "email": "martinalopezt2000@gmail.com",
-    "location": "Remoto / Latinoamérica",
-    "availability": "Disponible para colaboraciones técnicas y roles junior en Ciencia de Datos",
+    "email": "fm@gmail.com",
+    "location": "Chile",
+    "availability": "Disponible para colaboraciones técnicas y roles junior en Ciencia de Datos y Machine Learning",
     "socialLinks": [
       { "label": "GitHub", "url": "https://github.com" },
       { "label": "LinkedIn", "url": "https://linkedin.com" }
@@ -101,7 +101,7 @@
     }
   },
   "footer": {
-    "copyrightText": "© 2026 Martín López. Portafolio personal y proyectos técnicos.",
+    "copyrightText": "© 2026 Felipe Moreno. Portafolio personal y proyectos técnicos.",
     "creditsPrefix": "Créditos de desarrollo: construido con asistencia de",
     "creditsHighlight": "Google Gemini"
   }
