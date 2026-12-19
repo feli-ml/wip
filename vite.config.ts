@@ -5,8 +5,9 @@ import path from 'path';
 import {defineConfig} from 'vite';
 
 export default defineConfig(() => {
-  base:'/wip/';
+  
   return {
+    base:'/wip/',
     plugins: [
       react(),
       tailwindcss(),
