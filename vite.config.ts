@@ -5,7 +5,7 @@ import path from 'path';
 import {defineConfig} from 'vite';
 
 export default defineConfig(() => {
-  const base='/';
+  const base='/wip/';
   return {
     plugins: [
       react(),
